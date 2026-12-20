@@ -1,0 +1,30 @@
+# Environment files — never commit secrets
+.env
+**/.env
+*.env.local
+**/*.env.local
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+dist/
+build/
+**/dist/
+**/build/
+
+# Test coverage
+coverage/
+**/coverage/
+
+# Logs
+*.log
+**/*.log
+logs/
+**/logs/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/settings.json
